@@ -1,0 +1,13 @@
+.main-layout {
+  display: flex;
+  align-items: flex-start;
+  gap:  15px;
+  padding: 10px;
+}
+
+#notification-root {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}

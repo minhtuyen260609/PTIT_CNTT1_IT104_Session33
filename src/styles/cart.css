@@ -1,0 +1,83 @@
+.cart {
+  width: 40%;
+ 
+}
+
+.cart h2 {
+  background-color: #f2dedf;
+  color: #ae7979;
+  padding: 12px;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.cart table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart th,
+.cart td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.cart input {
+  width: 60px;
+  padding: 4px;
+}
+
+.total {
+  margin-top: 12px;
+  font-weight: bold;
+  color: red;
+}
+.success {
+  margin-top: 8px;
+  background-color: #d4edda;
+  color: #155724;
+  padding: 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.delete-success {
+  margin-top: 8px;
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn-update {
+  background-color: #67c0db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background-color: #d15c51;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+ 
+.empty-cart {
+  color: black;
+  font-style: sans-serif;
+  margin-top: 20px;
+}

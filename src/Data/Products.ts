@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: 1,
+    name: "Pizza",
+    price: 30,
+    quantity: 4,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlzzZojmuNvX4VrJpSXofpr5xFFhUVrIg6XqvDqqeLOudOKWq0jk7l&usqp=CAE&s",
+    description: "Pizza thơm ngon, giòn rụm, béo ngậy!",
+    inStock: true,
+  },
+  {
+    id: 2,
+    name: "Hamburger",
+    price: 15,
+    quantity: 1,
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkKS5Bhcj4D-GK8NNA96AZSRDrMuxAQ36xRn8JAYAk8hxeQfYd",
+    description: "Hamburger đầy đặn, đậm vị thịt!",
+    inStock: true,
+  },
+  {
+    id: 3,
+    name: "Bread",
+    price: 20,
+    quantity: 1,
+    image: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0zON8gHDqW1u8yxFm3LmFgaTbXtl3fngN0KrAUYfbG-RdXddk",
+    description: "Bánh mì nóng giòn, thơm lừng!",
+    inStock: true,
+  },
+  {
+    id: 4,
+    name: "Cake",
+    price: 10,
+    quantity: 1,
+    image: "ANd9GcRQCuabfyLFenIbECSsRWWwXHoGN1Y6pDPVooKUsQbZIF2EhLku",
+    description: "Bánh ngọt mềm mịn, tan chảy trong miệng!",
+    inStock: true,
+  },
+];
